@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "KuCsWfUDfNI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\rasm2\\Desktop\\git_reps\\hyggehjornet\\hyggehjornet.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rasm2\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.9\\microsoft.aspnetcore.app.internal.assets.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
