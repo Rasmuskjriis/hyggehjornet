@@ -1,0 +1,16 @@
+@page "/shop"
+@using Microsoft.VisualBasic
+
+<div class="flex">
+    @foreach (var item in items) {
+        <div class="flex content-center flex-col p-7 m-2 border rounded-2xl">
+            <div><img class="size-43 rounded-2xl" src="images/placeholder-image.png" /></div>
+            <p class="text-medium">@item</p>
+        </div>
+    }
+</div>
+
+@code {
+    private String[] items = ["garn", "brætspil"];
+
+}
