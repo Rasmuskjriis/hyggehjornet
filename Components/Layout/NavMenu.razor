@@ -1,27 +1,21 @@
-﻿<div class="flex justify-between p-2">
+﻿<div class="flex justify-between p-4">
     <div class="">
-        <a class="text-2xl !no-underline !text-gray-800" href="">Hyggehylden</a>
+        <a class="text-3xl !no-underline !text-gray-800" href="">Hyggehylden</a>
     </div>
 
     <div class="" onclick="document.querySelector('.navbar-toggler').click()">
         <nav class="flex right-0 items-end">
-            <div class="">
-                <NavLink class="p-2 m-2 rounded-2xl" href="" Match="NavLinkMatch.All">
-                    <span class="" aria-hidden="true"></span> Forside
-                </NavLink>
-            </div>
+            <NavMenuItem Href="" Match="NavLinkMatch.All">
+                <span class="text-2xl" aria-hidden="true"></span> Forside
+            </NavMenuItem>
             
-            <div class="">
-                <NavLink class="p-2 m-2 rounded-2xl" href="AboutUs">
-                    <span class="" aria-hidden="true"></span> Om os
-                </NavLink>
-            </div>
-                
-            <div class="">
-                <NavLink class="p-2 m-2 rounded-2xl" href="Contact">
-                    <span class="" aria-hidden="true"></span> Kontakt
-                </NavLink>
-            </div>
+            <NavMenuItem Href="om-os">
+                <span class="text-2xl" aria-hidden="true"></span> Om os
+            </NavMenuItem>
+
+            <NavMenuItem Href="kontakt">
+                <span class="text-2xl" aria-hidden="true"></span> Kontakt
+            </NavMenuItem>
         </nav>
     </div>
 </div>
