@@ -1,4 +1,4 @@
-using hyggehjornet.Components;
+using hyggehylden.Components;
 
 var builder = WebApplication.CreateBuilder(args);
 

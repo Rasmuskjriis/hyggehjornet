@@ -1,5 +1,5 @@
 {
-  "name": "hyggehjornet",
+  "name": "hyggehylden",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -26,13 +26,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Rasmuskjriis/hyggehjornet.git"
+    "url": "git+https://github.com/Rasmuskjriis/hyggehylden.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/Rasmuskjriis/hyggehjornet/issues"
+    "url": "https://github.com/Rasmuskjriis/hyggehylden/issues"
   },
-  "homepage": "https://github.com/Rasmuskjriis/hyggehjornet#readme"
+  "homepage": "https://github.com/Rasmuskjriis/hyggehylden#readme"
 }
