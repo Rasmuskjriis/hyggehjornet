@@ -5,6 +5,7 @@
 # Target directories (Build output)
 bin/*
 obj/*
+wwwroot/app.min.css
 
 # IDEs and Editors
 # ----------------
