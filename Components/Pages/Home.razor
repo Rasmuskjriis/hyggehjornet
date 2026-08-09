@@ -1,7 +1,31 @@
 ﻿@page "/"
 
-<PageTitle>Home</PageTitle>
+<div class="flex flex-col">    
+    <div class="relative h-96 w-full overflow-hidden">
+        <img class="object-cover w-full h-auto" src="images/placeholder-image.png" />
+        <div class="absolute inset-0 self-center ml-36">
+            <h1>Hyggehylden</h1>
+            <p>
+                Lorem ipsum dolor sit amet
+            </p>
+        </div>
+    </div>
 
-<h1>Hello, world!</h1>
-
-Welcome to your new app.
+    <div class="flex w-full h-full flex flex-row justify-center items-center">
+        <a class="flex border-2 border-gray-800 rounded-2xl w-44 h-44 m-5 justify-center items-center" href="shop">
+            <p class="text-center text-3xl !no-underline !text-gray-800">
+                Spil
+            </p>
+        </a>
+        <a class="flex border-2 border-gray-800 rounded-2xl w-44 h-44 m-5 justify-center items-center" href="shop">
+            <p class="text-center text-3xl !no-underline !text-gray-800">
+                Garn
+            </p>
+        </a>
+        <a class="flex border-2 border-gray-800 rounded-2xl w-44 h-44 m-5 justify-center items-center">
+            <p class="text-center text-3xl !no-underline !text-gray-800">
+                Køkken
+            </p>
+        </a>
+    </div>
+</div>
